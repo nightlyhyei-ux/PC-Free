@@ -1,0 +1,6 @@
+{
+  "name": "Windows",
+  "dockerComposeFile": "../compose.yml",
+  "service": "windows",
+  "forwardPorts": [8006, 3389]
+}
